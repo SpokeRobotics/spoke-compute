@@ -1,3 +1,3 @@
 # Compute
 
-![](images/spoke-compute.png)
+![](images/spoke-compute.webp)
